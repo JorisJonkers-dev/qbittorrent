@@ -20,7 +20,7 @@ permissions: {}
 
 jobs:
   publish-qbittorrent:
-    uses: JorisJonkers-dev/github-workflows/.github/workflows/container-publish.yml@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/container-publish.yml@56598a9e4b6f2f184570c56f0b324e8ec2a4cd80 # v0.52.0
     with:
       require-package-proxy: true
       image-name: qbittorrent
@@ -59,7 +59,7 @@ jobs:
       # The shared step also reads back the software version each image ships.
       - name: lock-images
         id: lock
-        uses: JorisJonkers-dev/github-workflows/actions/resolve-image-lock@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
+        uses: JorisJonkers-dev/github-workflows/actions/resolve-image-lock@56598a9e4b6f2f184570c56f0b324e8ec2a4cd80 # v0.52.0
         with:
           name: qbittorrent
           images: |
@@ -72,7 +72,7 @@ jobs:
       contents: read
       packages: write
       id-token: write
-    uses: JorisJonkers-dev/github-workflows/.github/workflows/publish-fragment.yml@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/publish-fragment.yml@56598a9e4b6f2f184570c56f0b324e8ec2a4cd80 # v0.52.0
     with:
       require-package-proxy: true
       project-file: deploy/qbittorrent.project.yml
